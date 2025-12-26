@@ -1,0 +1,159 @@
+.about{
+    text-align: center;
+     background: rgb(44, 37, 37);
+     height: 400px;
+     padding-top: 140px;
+}
+.about h1{
+    color: #fff;
+}
+.about p{
+    color: #fff;
+}
+.about_us p{
+   text-align: left;
+   width: 1200px;
+   font-size: 30px;
+   font-weight: 400;
+   color: black;
+}
+.about_us h1{
+    font-size: 60px;
+    color: black;
+    font-weight: 500;
+    
+}
+.about_image img{
+     width: 95vw;
+     height: auto;
+     border-radius: 20px;
+     margin-top: 20px;
+}
+.about_2{
+    margin-top: 100%;
+}
+.safuu_keenya h1,p{
+    color: black;
+}
+.safuu{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+.safuu_oromoo{
+    border: 2px solid green;
+    border-radius: 10px;
+}
+.safuu_oromoo h2{
+    text-align: center;
+    padding: 10px;
+}
+.culture{
+    display: flex;
+    gap: 25px;
+box-shadow: #fff;
+width: 100%;
+
+}
+.oral{
+    border: 1px solid rgb(29, 0, 87);
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.oral h2{
+    font-weight: 500;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 20px;
+}
+.oral p{
+    text-align: left;
+}
+.social{
+    display: flex;
+    gap: 25px;
+    margin-top: 50px;
+    
+}
+.contact_page{
+    margin-top: 30px;
+}
+.history{
+    display: block;
+    gap: 30px;
+}
+.ancient{
+    width: 100%;
+    height: 300px;
+
+}
+.ancient h1{
+    border: 1px solid rgb(25, 158, 13);
+    padding: 10px;
+    width: 350px;
+    height: 70px;
+    border-radius: 8px;
+    color: black;
+
+}
+.ancient h2{
+    text-align: left;
+    font-size: 27px;
+    font-weight: 600;
+}
+.ancient p{
+    text-align: left;
+}
+.last_page{
+    height: 50vh;
+background: #4f5e58; 
+    text-align: center;
+    font-size: 50px;
+    margin-top: 20px;  
+}
+    .last_page a{
+        font-weight: 600;
+        color: #f5f7f6;
+        border-radius: 30px;
+        text-decoration: none;
+        padding: 20px;
+        font-size: 35px;
+        border: 1px solid rgb(59, 20, 20);
+    }
+      .last_page a:hover{
+        background: orange;
+      }
+      .contact_page{
+        margin-top: 0px;
+        display: flex;
+        background: rgb(184, 129, 27);
+            gap: 50px;
+            padding-bottom: 60px;
+            padding-top: 50px;
+      }
+      .contact_page1{
+        width: 400px;
+        height: auto;
+      }
+      .contact_page2 li,a{
+        text-decoration: none;
+    font-size: 20px;
+      }
+      .contact_page2 a:hover{
+        background: #263038;
+      }
+      .contact_page3{
+        font-size: 20px;
+      }
+      .contact_page3 a:hover{
+        background: #4f5e58;
+
+      }
+.contact_page p{
+    font-size: 20px;
+}
+.contact_page1 img{
+    border-radius: 100px;
+    margin-top: 10px;
+   
+}

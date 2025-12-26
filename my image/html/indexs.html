@@ -1,0 +1,74 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Oromo - Home</title>
+    <link rel="stylesheet" href="styleees.css">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header>
+        <h1>Discover Oromo</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Oromo</a></li>
+                <li><a href="language.html">Language</a></li>
+                <li><a href="culture.html">Culture & Lifestyle</a></li>
+                <li><a href="tourism.html">Tourism</a></li>
+                <li><a href="community.html">Community</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Preserving and Promoting Oromo Culture and Heritage</h2>
+        <p>Connecting Oromo people worldwide and sharing our rich traditions.</p>
+        <a href="about.html" class="btn">Learn More</a>
+    </section>
+
+    <!-- Highlights Section -->
+    <section class="highlights">
+        <div class="highlight">
+            <h3>Language</h3>
+            <p>Learn Afaan Oromoo through lessons and audio guides.</p>
+        </div>
+        <div class="highlight">
+            <h3>Culture</h3>
+            <p>Explore Oromo traditions, festivals, foods, and arts.</p>
+        </div>
+        <div class="highlight">
+            <h3>Tourism</h3>
+            <p>Discover Oromo regions, attractions, and travel tips.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Discover Oromo. All Rights Reserved.</p>
+    </footer>
+    <?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $name = htmlspecialchars($_POST['name']);
+    $email = htmlspecialchars($_POST['email']);
+    $message = htmlspecialchars($_POST['message']);
+
+    $to = "your-email@example.com"; // Replace with your email
+    $subject = "Contact Form Submission from $name";
+    $body = "Name: $name\nEmail: $email\n\nMessage:\n$message";
+
+    if (mail($to, $subject, $body)) {
+        echo "Message sent successfully!";
+    } else {
+        echo "Failed to send message. Please try again.";
+    }
+}
+?>
+
+    <script src="script.js"></script>
+</body>
+</html>

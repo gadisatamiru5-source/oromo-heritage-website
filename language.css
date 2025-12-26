@@ -1,0 +1,234 @@
+body{
+    margin: 0;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+.hero{
+      background: #4f5e58; 
+      padding-top: 140px;
+      padding-bottom: 50px;
+      min-height: 75vh;
+}
+.button{
+   background: #4f5e58;  
+}
+
+header{
+    position: fixed;
+    top: 0;
+    width:100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:#263038;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 35px;
+}
+.container a{
+    font-weight: 600;
+    font: size 23px;
+    margin-right: 10px;
+    text-decoration: none;
+    justify-content: space-between;
+    padding-left: 35px;
+    color: aliceblue;
+    padding: 15px;
+    border-radius: 20px;
+transition: 0.3s ease;
+}
+.container a:hover{
+    color: #fff;
+    background: orange;
+    cursor: pointer;
+    
+}
+img{
+    height: 80px;
+    border-radius: 80px;
+}
+.img{
+    align-items: center;
+    color: antiquewhite;
+    padding-right: 30px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 60px;
+}
+.learn{
+    width: 100%;
+    height: 50vh;
+    background: #4f5e58;
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 140px;
+}
+.learn h1{
+    font-size:40px;
+    font-weight:600;
+    text-align: center;
+    color: black;
+}
+.learn p{
+    font-size: 30px;
+    font-weight: 400;
+    text-align: center;
+    color: black;
+    margin-top: 0px;
+}
+.learn_language{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+.latin{
+    width: 33.33%;
+    height: 150px;
+    border: 1px solid #0e3e66;
+    margin-top: 20px;
+}
+.latin h1{
+    text-align: center;
+    font-size: 30px;
+    margin-top: 5px;
+}
+.latin p{
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0px;
+}
+.start{
+     display: flex;
+     gap: 20px;
+}
+.meeting{
+    width: 800px;
+  margin: 20px;
+    border: 1px solid green;
+}
+.meeting h2{
+    font-size: 30px;
+    font-weight: 600;
+    text-align: center;
+}
+.start {
+  box-shadow: inset 2px 2px 5px #cc9f9f;
+}
+.meeting p{
+    font-size: 20px;
+    text-align: center;
+}
+.numbers{
+    display: flex;
+gap: 10px;
+}
+.count{
+    border: 1px solid rgb(160, 28, 28);
+    width: 200px;
+    height: 100px;
+    box-shadow: #4f5e58 2px 3px 2px;
+}
+.count h1{
+    text-align: center;
+}
+.count p{
+    text-align: center;
+}
+.for_All{
+    display: flex;
+    gap: 10px;
+}
+.family{
+    border: 1px solid blue;
+    border-radius: 8px;
+    height: 100px;
+    width: 300px;
+    text-align: center;
+
+    box-shadow: #cc9f9f 2px 3px;
+}
+.forAll{
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+.learning_method{
+    display: flex;
+    gap: 20px;
+}
+.Tip{
+width: 470px;
+border: 1px solid greenyellow;
+box-shadow: grey 10px 10px 10px 10px;
+padding-right: 20px;
+}
+.last_page{
+    height: 60vh;
+background: #4f5e58; 
+    text-align: center;
+    font-size: 50px;
+    margin-top: 20px;
+    padding-bottom: 60px;
+}
+    .last_page a{
+        font-weight: 600;
+        color: #f5f7f6;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 35px;
+        border: 2px solid rgb(59, 20, 20);
+    }
+      .last_page a:hover{
+        background: orange
+        
+        ;
+      }
+      .contact_page{
+        display: flex;
+        background: rgb(184, 129, 27);
+            gap: 50px;
+      }
+      .contact_page1{
+        width: 400px;
+        height: auto;
+      }
+      .contact_page2 li,a{
+        text-decoration: none;
+    font-size: 20px;
+      }
+      .contact_page2 a:hover{
+        background: #263038;
+      }
+      .contact_page3{
+        font-size: 20px;
+      }
+      .contact_page3 a:hover{
+        background: #4f5e58;
+      }
+.contact_page p{
+    font-size: 20px;
+}
+.contact_page1 img{
+    border-radius: 100px;
+    margin-top: 10px;
+   
+}
+.calculator{
+    font-size: 26px;
+    text-align: center;
+    text-decoration: none;
+    padding: 30px;
+    border: 1px solid green;
+    border-radius: 20px;
+    color: #fff;
+    background-color: rgb(211, 90, 90);
+    margin-left: 600px;
+}
+
+.calculator:hover{
+    background: orange;
+}

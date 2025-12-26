@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="om">
+<head>
+    <meta charset="UTF-8">
+    <title>Kalkuleetara Afaan Oromoo</title>
+    <style>
+        body {background:url("my image/bg.jpg");
+         font-family: sans-serif; display: flex; justify-content: center; padding-top: 50px;}
+.calculator { background:burlywood; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); width: 300px; }
+input { width: 90%; padding: 10px; margin-bottom: 10px; border: 1px solid #ccc; border-radius: 5px; }
+.buttons { display: flex; gap: 10px; margin-bottom: 20px; }
+button { flex: 1; padding: 10px; cursor: pointer; background: #007bff; color: white; border: none; border-radius: 5px; font-size: 18px; }
+button:hover { background: #a26d6d; }
+#result-box { background: #fff; padding: 10px; border-radius: 5px; font-weight: 600; }
+#lakkofsa { font-weight: bold; font-size: 20px; margin: 0; }
+#jecha { color: #555; font-style: italic; margin-top: 5px; }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h2>You Can Learn Mathemathics in Afaan Oromoo</h2>
+        <input type="number" id="num1" placeholder="Lakk 1ffaa">
+        <input type="number" id="num2" placeholder="Lakk 2ffaa">
+        
+        <div class="buttons">
+            <button onclick="calculate('+')">+</button>
+            <button onclick="calculate('-')">-</button>
+            <button onclick="calculate('*')">×</button>
+            <button onclick="calculate('/')">÷</button>
+        </div>
+
+        <div id="result-box">
+            <p id="lakkofsa">Buaa: 0</p>
+            <p id="jecha">Jechaan: Zero</p>
+        </div>
+    </div>
+    <script>
+       function garaJechaatti(n) {
+    if (n === 0) return "Zero";
+    if (n < 0) return "Minus " + garaJechaatti(Math.abs(n));
+
+    const tokkee = ["", "Tokko", "Lama", "Sadii", "Afur", "Shan", "Jaha", "Torba", "Saddeet", "Sagal"];
+    const kurnee = ["Kudhan", "Kudha-tokko", "Kudha-lama", "Kudha-sadii", "Kudha-afur", "Kudha-shan", "Kudha-jaha", "Kudha-torba", "Kudha-saddeet", "Kudha-sagal"];
+    const diddamee = ["", "", "Digdama", "Soddoma", "Afurtama", "Shantama", "jaatama", "Torbatama", "Saddeettama", "Sagaltama"];
+
+    let jecha = "";
+    if (n >= 1000000000) {
+        let bil = Math.floor(n / 1000000000);
+        jecha += "Biliyoona " + garaJechaatti(bil).toLowerCase() + " ";
+        n %= 1000000000;
+    }
+
+    // 2. Miliyoona
+    if (n >= 1000000) {
+        let mil = Math.floor(n / 1000000);
+        if (jecha !== "") jecha += "fi ";
+        jecha += "Miliyoona " + garaJechaatti(mil).toLowerCase() + " ";
+        n %= 1000000;
+    }
+    
+
+   
+   if (n >= 1000) {
+        let k = Math.floor(n / 1000);
+        if (k === 1) {
+            jecha += "Kuma ";
+        } else {
+          
+            jecha += "Kuma " + garaJechaatti(k).toLowerCase() + " ";
+        }
+        n %= 1000;
+    }
+
+ 
+    if (n >= 100) {
+        let dh = Math.floor(n / 100);
+        
+        if (jecha !== "") jecha += "fi ";
+        jecha += "Dhibba " + tokkee[dh].toLowerCase() + " ";
+        n %= 100;
+    }
+    if (n > 0) {
+        if (jecha !== "") jecha += "fi "; 
+        if (n < 10) {
+            jecha += tokkee[n];
+        } else if (n < 20) {
+            jecha += kudnee[n - 10];
+        } else {
+            let t = n % 10;
+            let k = Math.floor(n / 10);
+            jecha += diddamee[k] + (t !== 0 ? "-mi-" + tokkee[t].toLowerCase() : "");
+        }
+    }
+    return jecha.trim();
+}
+function calculate(op) {
+    let n1 = Number(document.getElementById("num1").value);
+    let n2 = Number(document.getElementById("num2").value);
+    let result = 0;
+    if (op === '+') result = n1 + n2;
+    if (op === '-') result = n1 - n2;
+    if (op === '*') result = n1 * n2;
+    if (op === '/') result = n2 !== 0 ? n1 / n2 : 0;
+    result = Math.round(result); 
+    document.getElementById("lakkofsa").innerText = "Buaa: " + result.toLocaleString();
+    document.getElementById("jecha").innerText = "Jechaan: " + garaJechaatti(result);
+}
+    </script>
+</body>
+</html>
