@@ -1,0 +1,242 @@
+body{
+    margin: 0;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+.hero{
+      background: #4f5e58; 
+      padding-top: 140px;
+      padding-bottom: 50px;
+      min-height: 75vh;
+}
+.button{
+   background: #4f5e58;  
+}
+
+header{
+    position: fixed;
+    top: 0;
+    width:100%;
+    height: 90px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:#263038;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 35px;
+}
+.container a{
+    font-weight: 600;
+    font: size 23px;
+    margin-right: 10px;
+    text-decoration: none;
+    justify-content: space-between;
+    padding-left: 35px;
+    color: aliceblue;
+    padding: 15px;
+    border-radius: 20px;
+transition: 0.3s ease;
+}
+.container a:hover{
+    color: #fff;
+    background: orange;
+    cursor: pointer;
+    
+}
+img{
+    height: 80px;
+    border-radius: 80px;
+}
+.img{
+    align-items: center;
+    color: antiquewhite;
+    padding-right: 30px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 60px;
+}
+h1,p{
+    text-align: center;
+    color: rgb(177, 154, 154);
+}
+h1{
+    font-size: 45px;
+    padding: 20px;
+    margin-top: 100px;
+}
+p{
+    font-size: 35px;
+    padding-top: 10px;
+    padding: 20px;
+   
+}
+.button{
+    display: flex;
+     height: 50px;
+    justify-content: center;
+      gap: 40px;
+      text-decoration: none;
+       align-items: center;
+       background: #4f5e58; 
+}
+.btn{
+    margin-top: 100px;
+    font-size: 35px;
+     border: 5px;
+      border-radius: 80px;
+      padding:25px;
+      color:rgb(49, 8, 8);
+}
+.btn:hover{
+    background-color: gray;}
+    .secondpage{
+        margin-top: 100px;
+        background: none;
+    }
+    .secondpage_box {
+        display: flex;
+        gap: 50px;
+        width: 1470px;
+        height: 300px;
+        text-align: center;
+    }
+    .head1{
+        background: whitesmoke;             
+    }
+    .secondpage h1{
+        font-size:60px;
+        font-weight: 800;
+        padding-top: 50px;
+        color: black;
+    }
+    .secondpage p{
+        color: black;
+    }    .head1 a{
+                text-decoration: none;
+    }
+    .head1 p{
+        color: black;
+
+    }
+    .image2{
+        display: flex;
+        gap: 20px;
+    }
+    .image2 img{
+        width: 33.33%;
+        height: 300px;
+        border-radius: 8px;
+    }
+        .image2 img:hover{
+        transform: scale(1.05);
+        transition: 0.3s;
+       }
+    .head2 h1{
+        font-size:30px;
+        color : black;
+        font-weight: 600;
+    }
+.container_thirdpage{
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+    }
+.thirdpage{
+    text-align: left;
+    margin-top: 50px;
+    width: 500px;
+    border:2px solid green;
+    box-shadow: #f5f7f6;
+}
+.thirdpage a{
+    text-decoration: none;
+    color:rgb(32, 6, 6);
+    font-size: 30px;
+    font-weight: 600;
+border-radius: 30px;
+}
+.thirdpage p{
+    color: black;
+}
+.thirdpage a:hover{
+    background: orange;
+}
+.lang_btn{
+    font-size: 30px;
+    border-radius: 20px;
+    margin-left: 50px;
+}
+.last_page{
+    height: 50vh;
+background: #4f5e58; 
+    text-align: center;
+    font-size: 50px;
+    margin-top: 20px;
+    padding-bottom: 60px;
+}
+   .last_page a{
+        font-weight: 600;
+        color: #f5f7f6;
+        border-radius: 30px;
+        text-decoration: none;
+        padding: 20px;
+        font-size: 35px;
+        border: 1px solid rgb(59, 20, 20);
+    }
+      .last_page a:hover{
+        background: orange;
+      }
+      .contact_page{
+        display: flex;
+        background: rgb(184, 129, 27);
+            gap: 50px;
+            padding-bottom: 30px;
+      }
+      .contact_page1{
+        width: 400px;
+        height: auto;
+      }
+      .contact_page2 li,a{
+        text-decoration: none;
+    font-size: 20px;
+      }
+      .contact_page2 a:hover{
+        background: #263038;
+      }
+      .contact_page3{
+        font-size: 20px;
+      }
+      .contact_page3 a:hover{
+        background: #4f5e58;
+
+      }
+.contact_page p{
+    font-size: 20px;
+}
+.contact_page1 img{
+    border-radius: 100px;
+    margin-top: 10px;
+}
+.contact_page3 p{
+    color: black;
+    font-weight: 600;
+}
+.menu-toggle {
+    display: none;
+    font-size: 10px;
+    color: white;
+    cursor: pointer;
+    padding-right: 10px;
+}
+
+/* 📱 Mobile view only */
+@media (max-width: 768px) {
+
+    .menu-toggle {
+        display: block;
+    }
+}
